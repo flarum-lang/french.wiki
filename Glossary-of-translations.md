@@ -2,12 +2,16 @@ Here you can find the main translations used in the language pack for English te
 
 English term | French translation
 ------------ | ------------------
+Account | Compte
 Address | Adresse
+Admin | Administrateur
+Administrator | Administrateur
 Asset | Ressource
 Authentication | Authentification
 Banner | Bannière
 Close | Fermer
 Configuration | Configuration
+Control | Commande
 Dark Mode | Mode nuit
 Dashboard | Tableau de bord
 Database | Base de données
@@ -36,24 +40,34 @@ Hide | Masquer
 Home | Accueil
 Host | Hôte
 Highlight color | Couleur de surbrillance
+Icon | Icône
 Install | Installer
 Language | Langue
+Log In | Connexion
+Log Out | Déconnexion
 Logo | Logo
+Member | Membre
 Minimize | Réduire
+Mod | Modérateur
+Moderator | Modérateur
 Name | Nom
 Next | Suivant
+Online | En ligne
 Password | Mot de passe
 Permission | Permission
 Post | Message
 Post | Publier
 Preview | Prévisualiser
 Previous | Précédent
+Privacy | Confidentialité
 Refresh | Actualiser
 Relevance | Pertinence
+Remove | Supprimer
+Reply | Répondre
+Restore | Restaurer
 Send | Envoyer
 Sender | Expéditeur
 Setting | Paramètre
-Sign In | Connexion
 Sign Up | Inscription
 Slug | Identifiant texte unique
 Tag | Balise
