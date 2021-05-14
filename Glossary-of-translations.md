@@ -17,7 +17,7 @@ Close | Fermer
 Cluster | Grappe de serveurs
 Configuration | Configuration
 Control | Commande
-Dark Mode | Mode nuit
+Dark Mode | Mode sombre
 Dashboard | Tableau de bord
 Database | Base de données
 Delete | Supprimer
