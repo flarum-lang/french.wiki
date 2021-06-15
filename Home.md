@@ -1,3 +1,5 @@
+# Glossary
+
 Here you can find the main translations used in the language pack for English terms. This list is not exhaustive. Of course, as with any piece of language, the context of the sentence is extremely important and the translation of a term may vary. You will notice that some terms have different translations depending on the context.
 
 English term | French translation
