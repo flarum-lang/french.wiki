@@ -5,6 +5,7 @@ Here you can find the main translations used in the language pack for English te
 English term | French translation
 ------------ | ------------------
 Account | Compte
+Ad | Publicité
 Address | Adresse
 Admin | Administrateur
 Administrator | Administrateur
@@ -13,7 +14,10 @@ Application | Application
 Asset | Ressource
 Authentication | Authentification
 Banner | Bannière
+Block | Bloquer
+Block | Empêcher
 Bypass | Contourner
+Categorie | Catégorie
 Categorize | Catégoriser
 Close | Fermer
 Cluster | Grappe de serveurs
@@ -24,6 +28,7 @@ Dashboard | Tableau de bord
 Database | Base de données
 Delete | Supprimer
 Description | Description
+Device | Appareil
 Disable | Désactiver
 Discussion | Discussion
 Display Name | Nom d'affichage
@@ -36,14 +41,17 @@ Email address | Adresse de courriel
 Emoji | Émoji
 Enable | Activer
 Encryption | Chiffrement
+Excerpt | Extrait
 Extension | Extension
 Favicon | Favicon
 Feature | Fonctionnalité
+Feed | Flux
 Flag | Signaler
 Follow | S'abonner
 Footer | Pied de page
 Formatting | Mise en page
 Forum | Forum
+Frontpage | Page d'accueil
 Full Screen | Mode plein écran
 Group | Groupe
 Guest | Invité
@@ -54,6 +62,8 @@ Home | Accueil
 Host | Hôte
 Highlight color | Couleur de surbrillance
 Icon | Icône
+ID | Identifiant
+ID | Référence
 Indentation | Indentation
 Install | Installer
 Key | Clé
@@ -62,6 +72,7 @@ Lock | Verrouiller
 Log In | Connexion
 Log Out | Déconnexion
 Logo | Logo
+Maintenance | Maintenance
 Member | Membre
 Mention | Mentionner
 Minimize | Réduire
@@ -71,6 +82,8 @@ Name | Nom
 Next | Suivant
 Nickname | Pseudonyme
 Online | En ligne
+Opt In | Participer
+Option | Option
 Password | Mot de passe
 Permission | Permission
 Post | Message
@@ -86,6 +99,7 @@ Reply | Répondre
 Requirement | Restriction
 Restrict | Restreindre
 Restore | Restaurer
+Save | Enregistrer
 Secondary | Secondaire
 Send | Envoyer
 Sender | Expéditeur
@@ -95,6 +109,7 @@ Slug | Identifiant texte unique
 Status | Statut
 Sticky | Épingler
 Suspension | Suspension
+Syndication | Syndication
 Tag | Balise
 Tag | Étiquette
 Textarea | Zone de texte
@@ -110,5 +125,6 @@ Unsticky | Désépingler
 User | Utilisateur
 Username | Nom d'utilisateur
 Website | Site internet
+Widget | Widget
 
 Also, note that `successfully` is not literally translated as `avec succès`. For example, in a sentence like `Email sent successfully`, the French translation will simply be `Le courriel a été envoyé`.
