@@ -50,6 +50,7 @@ Enable | Activer
 Encryption | Chiffrement
 Event | Événement
 Excerpt | Extrait
+Extender | Prolongateur
 Extension | Extension
 Favicon | Favicon
 Feature | Fonctionnalité
@@ -65,6 +66,7 @@ Group | Groupe
 Guest | Invité
 Guideline | Règlement
 Header | En-tête
+Hero | Bandeau
 Hide | Masquer
 Hierarchy | Hiérarchie
 Home | Accueil
@@ -74,6 +76,7 @@ Icon | Icône
 ID | Identifiant
 ID | Référence
 Indentation | Indentation
+Inspect | Contrôler
 Install | Installer
 Key | Clé
 Language | Langue
@@ -110,6 +113,7 @@ Requirement | Restriction
 Restrict | Restreindre
 Restore | Restaurer
 Save | Enregistrer
+Scratchpad | Bloc-notes
 Secondary | Secondaire
 Send | Envoyer
 Sender | Expéditeur
@@ -122,6 +126,7 @@ Status | Statut
 Sticky | Épingler
 Submit | Envoyer
 Submit | Soumettre
+Subscription | Abonnement
 Suspension | Suspension
 Syndication | Syndication
 Tag | Balise
