@@ -6,6 +6,7 @@ English term | French translation
 ------------ | ------------------
 Account | Compte
 Ad | Publicité
+Add | Ajouter
 Address | Adresse
 Admin | Administrateur
 Administrator | Administrateur
@@ -16,13 +17,18 @@ Authentication | Authentification
 Banner | Bannière
 Block | Bloquer
 Block | Empêcher
+Bookmark | Favori
 Bypass | Contourner
+Cancel | Annuler
 Categorie | Catégorie
 Categorize | Catégoriser
 Close | Fermer
 Cluster | Grappe de serveurs
 Configuration | Configuration
+Continue | Continuer
 Control | Commande
+Create | Créer
+Customize | Personnaliser
 Dark Mode | Mode sombre
 Dashboard | Tableau de bord
 Database | Base de données
@@ -36,11 +42,13 @@ Domain | Domaine
 Donate | Faire un don
 Download | Télécharger
 Driver | Pilote
+Edit | Modifier
 Email | Courriel
 Email address | Adresse de courriel
 Emoji | Émoji
 Enable | Activer
 Encryption | Chiffrement
+Event | Événement
 Excerpt | Extrait
 Extension | Extension
 Favicon | Favicon
@@ -55,6 +63,7 @@ Frontpage | Page d'accueil
 Full Screen | Mode plein écran
 Group | Groupe
 Guest | Invité
+Guideline | Règlement
 Header | En-tête
 Hide | Masquer
 Hierarchy | Hiérarchie
@@ -92,6 +101,7 @@ Preview | Prévisualiser
 Previous | Précédent
 Primary | Primaire
 Privacy | Confidentialité
+Random | Aléatoire
 Refresh | Actualiser
 Relevance | Pertinence
 Remove | Supprimer
@@ -104,10 +114,14 @@ Secondary | Secondaire
 Send | Envoyer
 Sender | Expéditeur
 Setting | Paramètre
+Schedule | Planifier
+Sign In | Connexion
 Sign Up | Inscription
 Slug | Identifiant texte unique
 Status | Statut
 Sticky | Épingler
+Submit | Envoyer
+Submit | Soumettre
 Suspension | Suspension
 Syndication | Syndication
 Tag | Balise
@@ -124,6 +138,7 @@ Unlock | Déverrouiller
 Unsticky | Désépingler
 User | Utilisateur
 Username | Nom d'utilisateur
+Webhook | Webhook
 Website | Site internet
 Widget | Widget
 
