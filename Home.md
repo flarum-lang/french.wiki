@@ -4,6 +4,7 @@ Here you can find the main translations used in the language pack for English te
 
 English term | French translation
 ------------ | ------------------
+Access | Accès
 Account | Compte
 Ad | Publicité
 Add | Ajouter
@@ -14,6 +15,9 @@ App | Application
 Application | Application
 Asset | Ressource
 Authentication | Authentification
+Background | Arrière-plan
+Backup | Sauvegarde
+Badge | Badge
 Banner | Bannière
 Block | Bloquer
 Block | Empêcher
@@ -25,6 +29,7 @@ Categorize | Catégoriser
 Close | Fermer
 Cluster | Grappe de serveurs
 Configuration | Configuration
+Container | Conteneur
 Continue | Continuer
 Control | Commande
 Create | Créer
@@ -32,6 +37,7 @@ Customize | Personnaliser
 Dark Mode | Mode sombre
 Dashboard | Tableau de bord
 Database | Base de données
+DB | Base de données
 Delete | Supprimer
 Description | Description
 Device | Appareil
@@ -48,6 +54,7 @@ Email address | Adresse de courriel
 Emoji | Émoji
 Enable | Activer
 Encryption | Chiffrement
+Endpoint | Point d'accès
 Event | Événement
 Excerpt | Extrait
 Extender | Prolongateur
@@ -55,6 +62,7 @@ Extension | Extension
 Favicon | Favicon
 Feature | Fonctionnalité
 Feed | Flux
+File | Fichier
 Flag | Signaler
 Follow | S'abonner
 Footer | Pied de page
@@ -62,6 +70,7 @@ Formatting | Mise en page
 Forum | Forum
 Frontpage | Page d'accueil
 Full Screen | Mode plein écran
+Generate | Générer
 Group | Groupe
 Guest | Invité
 Guideline | Règlement
@@ -71,6 +80,7 @@ Hide | Masquer
 Hierarchy | Hiérarchie
 Home | Accueil
 Host | Hôte
+Hostname | Nom d'hôte
 Highlight color | Couleur de surbrillance
 Icon | Icône
 ID | Identifiant
@@ -80,6 +90,7 @@ Inspect | Contrôler
 Install | Installer
 Key | Clé
 Language | Langue
+Location | Emplacement
 Lock | Verrouiller
 Log In | Connexion
 Log Out | Déconnexion
@@ -89,6 +100,7 @@ Member | Membre
 Mention | Mentionner
 Minimize | Réduire
 Mod | Modérateur
+Mode | Mode
 Moderator | Modérateur
 Name | Nom
 Next | Suivant
@@ -96,10 +108,16 @@ Nickname | Pseudonyme
 Online | En ligne
 Opt In | Participer
 Option | Option
+Optional | Facultatif
 Password | Mot de passe
+Path | Chemin
 Permission | Permission
+Popup | Fenêtre intruse
+Port | Port
+Position | Position
 Post | Message
 Post | Publier
+Prefix | Préfixe
 Preview | Prévisualiser
 Previous | Précédent
 Primary | Primaire
@@ -108,22 +126,28 @@ Random | Aléatoire
 Refresh | Actualiser
 Relevance | Pertinence
 Remove | Supprimer
+Reason | Motif
 Reply | Répondre
 Requirement | Restriction
 Restrict | Restreindre
 Restore | Restaurer
 Save | Enregistrer
+Schedule | Planifier
 Scratchpad | Bloc-notes
 Secondary | Secondaire
 Send | Envoyer
 Sender | Expéditeur
+Server | Serveur
 Setting | Paramètre
 Schedule | Planifier
 Sign In | Connexion
 Sign Up | Inscription
 Slug | Identifiant texte unique
+Spacer | Espacement
+Start | Démarrer
 Status | Statut
 Sticky | Épingler
+Store | Conserver
 Submit | Envoyer
 Submit | Soumettre
 Subscription | Abonnement
@@ -133,7 +157,9 @@ Tag | Balise
 Tag | Étiquette
 Textarea | Zone de texte
 Theme | Thème
+Timeout | Délai d'expiration
 Title | Titre
+Token | Jeton
 Tools | Outils
 Upload | Transférer
 Unfollow | Se désabonner
