@@ -21,6 +21,7 @@ Badge | Badge
 Banner | Bannière
 Block | Bloquer
 Block | Empêcher
+Body | Corps
 Bookmark | Favori
 Bypass | Contourner
 Cancel | Annuler
@@ -63,6 +64,7 @@ Favicon | Favicon
 Feature | Fonctionnalité
 Feed | Flux
 File | Fichier
+Filter | Filtre
 Flag | Signaler
 Follow | S'abonner
 Footer | Pied de page
@@ -147,7 +149,9 @@ Spacer | Espacement
 Start | Démarrer
 Status | Statut
 Sticky | Épingler
+String | Chaîne
 Store | Conserver
+Subject | Sujet
 Submit | Envoyer
 Submit | Soumettre
 Subscription | Abonnement
