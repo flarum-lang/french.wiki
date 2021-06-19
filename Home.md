@@ -67,6 +67,7 @@ File | Fichier
 Filter | Filtre
 Flag | Signaler
 Follow | S'abonner
+Follow | Suivre
 Footer | Pied de page
 Formatting | Mise en page
 Forum | Forum
@@ -97,6 +98,7 @@ Lock | Verrouiller
 Log In | Connexion
 Log Out | Déconnexion
 Logo | Logo
+Lurk | Surveiller
 Maintenance | Maintenance
 Member | Membre
 Mention | Mentionner
@@ -167,6 +169,7 @@ Token | Jeton
 Tools | Outils
 Upload | Transférer
 Unfollow | Se désabonner
+Unfollow | Ne plus suivre
 Unignore | Ne plus ignorer
 Uninstall | Désinstaller
 Unlock | Déverrouiller
