@@ -15,7 +15,9 @@ Advertorial | Publireportage
 App | Application
 Application | Application
 Asset | Ressource
+Attach | Joindre
 Authentication | Authentification
+Backend | Application dorsale
 Background | Arrière-plan
 Backup | Sauvegarde
 Badge | Badge
@@ -24,6 +26,7 @@ Block | Bloquer
 Block | Empêcher
 Body | Corps
 Bookmark | Favori
+Bucket | Espace de stockage mémoire
 Bypass | Contourner
 Cancel | Annuler
 Categorie | Catégorie
@@ -77,6 +80,7 @@ Forum | Forum
 Frontend | Application frontale
 Frontpage | Page d'accueil
 Full Screen | Mode plein écran
+Gamification | Ludification
 Generate | Générer
 Group | Groupe
 Guest | Invité
@@ -88,6 +92,7 @@ Hierarchy | Hiérarchie
 Home | Accueil
 Host | Hôte
 Hostname | Nom d'hôte
+Hotlink | Lien hypertexte automatique
 Highlight color | Couleur de surbrillance
 Icon | Icône
 ID | Identifiant
@@ -157,6 +162,7 @@ Sign In | Connexion
 Sign Up | Inscription
 Slug | Identifiant texte unique
 Spacer | Espacement
+Split | Séparer
 Start | Démarrer
 Status | Statut
 Sticky | Épingler
@@ -173,6 +179,7 @@ Tag | Balise
 Tag | Étiquette
 Textarea | Zone de texte
 Theme | Thème
+Thumbnail | Vignette
 Timeout | Délai d'expiration
 Title | Titre
 Token | Jeton
