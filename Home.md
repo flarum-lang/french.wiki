@@ -11,6 +11,7 @@ Add | Ajouter
 Address | Adresse
 Admin | Administrateur
 Administrator | Administrateur
+Advertorial | Publireportage
 App | Application
 Application | Application
 Asset | Ressource
@@ -34,6 +35,7 @@ Container | Conteneur
 Continue | Continuer
 Control | Commande
 Create | Créer
+Criterion | Critère
 Customize | Personnaliser
 Dark Mode | Mode sombre
 Dashboard | Tableau de bord
@@ -58,6 +60,7 @@ Encryption | Chiffrement
 Endpoint | Point d'accès
 Event | Événement
 Excerpt | Extrait
+Export | Exporter
 Extender | Prolongateur
 Extension | Extension
 Favicon | Favicon
@@ -71,6 +74,7 @@ Follow | Suivre
 Footer | Pied de page
 Formatting | Mise en page
 Forum | Forum
+Frontend | Application frontale
 Frontpage | Page d'accueil
 Full Screen | Mode plein écran
 Generate | Générer
@@ -88,11 +92,14 @@ Highlight color | Couleur de surbrillance
 Icon | Icône
 ID | Identifiant
 ID | Référence
+Import | Importer
 Indentation | Indentation
 Inspect | Contrôler
 Install | Installer
 Key | Clé
+Label | Libellé
 Language | Langue
+Locale | Variable linguistique
 Location | Emplacement
 Lock | Verrouiller
 Log In | Connexion
@@ -115,7 +122,9 @@ Option | Option
 Optional | Facultatif
 Password | Mot de passe
 Path | Chemin
+Paywall | Péage de lecture numérique
 Permission | Permission
+Placeholder | Paramètre fictif
 Popup | Fenêtre intruse
 Port | Port
 Position | Position
@@ -158,6 +167,7 @@ Submit | Envoyer
 Submit | Soumettre
 Subscription | Abonnement
 Suspension | Suspension
+Switch | Interrupteur
 Syndication | Syndication
 Tag | Balise
 Tag | Étiquette
@@ -167,6 +177,7 @@ Timeout | Délai d'expiration
 Title | Titre
 Token | Jeton
 Tools | Outils
+Translate | Traduire
 Upload | Transférer
 Unfollow | Se désabonner
 Unfollow | Ne plus suivre
