@@ -2,6 +2,10 @@
 
 Here you can find the main translations used in the language pack for English terms. This list is not exhaustive. Of course, as with any piece of language, the context of the sentence is extremely important and the translation of a term may vary. You will notice that some terms have different translations depending on the context.
 
+First, note that `successfully` is not literally translated as `avec succès`. For example, in a sentence like `Email sent successfully`, the French translation will simply be `Le courriel a été envoyé`.
+
+Second, French guillemets (« good example ») are to be used, not double quotation marks ("bad example").
+
 English term | French translation
 ------------ | ------------------
 Access | Accès
@@ -22,6 +26,7 @@ Background | Arrière-plan
 Backup | Sauvegarde
 Badge | Badge
 Banner | Bannière
+Bio | Biographie
 Block | Bloquer
 Block | Empêcher
 Body | Corps
@@ -44,9 +49,11 @@ Dark Mode | Mode sombre
 Dashboard | Tableau de bord
 Database | Base de données
 DB | Base de données
+Definition | Définition
 Delete | Supprimer
 Description | Description
 Device | Appareil
+Directory | Répertoire
 Disable | Désactiver
 Discussion | Discussion
 Display Name | Nom d'affichage
@@ -55,6 +62,7 @@ Donate | Faire un don
 Download | Télécharger
 Driver | Pilote
 Edit | Modifier
+Editor | Éditeur
 Email | Courriel
 Email address | Adresse de courriel
 Emoji | Émoji
@@ -66,6 +74,7 @@ Excerpt | Extrait
 Export | Exporter
 Extender | Prolongateur
 Extension | Extension
+Extra | Supplémentaire
 Favicon | Favicon
 Feature | Fonctionnalité
 Feed | Flux
@@ -85,6 +94,7 @@ Generate | Générer
 Group | Groupe
 Guest | Invité
 Guideline | Règlement
+Hashtag | Mot-dièse
 Header | En-tête
 Hero | Bandeau
 Hide | Masquer
@@ -101,9 +111,11 @@ Import | Importer
 Indentation | Indentation
 Inspect | Contrôler
 Install | Installer
+Item | Élément
 Key | Clé
 Label | Libellé
 Language | Langue
+Line | Ligne
 Locale | Variable linguistique
 Location | Emplacement
 Lock | Verrouiller
@@ -116,9 +128,11 @@ Member | Membre
 Mention | Mentionner
 Minimize | Réduire
 Mod | Modérateur
+Modal | Fenêtre
 Mode | Mode
 Moderator | Modérateur
 Name | Nom
+Newsletter | Lettre d'information
 Next | Suivant
 Nickname | Pseudonyme
 Online | En ligne
@@ -149,8 +163,11 @@ Reply | Répondre
 Requirement | Restriction
 Restrict | Restreindre
 Restore | Restaurer
+Revision | Révision
+Role | Rôle
 Save | Enregistrer
 Schedule | Planifier
+Shortcode | Shortcode
 Scratchpad | Bloc-notes
 Secondary | Secondaire
 Send | Envoyer
@@ -175,6 +192,7 @@ Subscription | Abonnement
 Suspension | Suspension
 Switch | Interrupteur
 Syndication | Syndication
+Syntax | Syntaxe
 Tag | Balise
 Tag | Étiquette
 Textarea | Zone de texte
@@ -197,5 +215,3 @@ Username | Nom d'utilisateur
 Webhook | Webhook
 Website | Site internet
 Widget | Widget
-
-Also, note that `successfully` is not literally translated as `avec succès`. For example, in a sentence like `Email sent successfully`, the French translation will simply be `Le courriel a été envoyé`.
