@@ -127,8 +127,10 @@ Log Out | Déconnexion
 Logo | Logo
 Lurk | Surveiller
 Maintenance | Maintenance
+Manager | Gestionnaire
 Member | Membre
 Mention | Mentionner
+Metadata | Métadonnées
 Minimize | Réduire
 Mod | Modérateur
 Modal | Fenêtre
