@@ -31,6 +31,7 @@ Block | Bloquer
 Block | Empêcher
 Body | Corps
 Bookmark | Favori
+Box | Zone
 Bucket | Espace de stockage mémoire
 Bypass | Contourner
 Cancel | Annuler
@@ -38,6 +39,7 @@ Categorie | Catégorie
 Categorize | Catégoriser
 Close | Fermer
 Cluster | Grappe de serveurs
+Composer | Compositeur
 Configuration | Configuration
 Container | Conteneur
 Continue | Continuer
@@ -84,6 +86,7 @@ Flag | Signaler
 Follow | S'abonner
 Follow | Suivre
 Footer | Pied de page
+Form | Formulaire
 Formatting | Mise en page
 Forum | Forum
 Frontend | Application frontale
@@ -141,6 +144,7 @@ Option | Option
 Optional | Facultatif
 Password | Mot de passe
 Path | Chemin
+Payload | Charge utile
 Paywall | Péage de lecture numérique
 Permission | Permission
 Placeholder | Paramètre fictif
@@ -180,6 +184,7 @@ Sign Up | Inscription
 Slug | Identifiant texte unique
 Spacer | Espacement
 Split | Séparer
+Standalone | Autonome
 Start | Démarrer
 Status | Statut
 Sticky | Épingler
@@ -195,11 +200,13 @@ Syndication | Syndication
 Syntax | Syntaxe
 Tag | Balise
 Tag | Étiquette
+Template | Modèle
 Textarea | Zone de texte
 Theme | Thème
 Thumbnail | Vignette
 Timeout | Délai d'expiration
 Title | Titre
+Toast | Bulle de notification
 Token | Jeton
 Tools | Outils
 Translate | Traduire
