@@ -110,10 +110,12 @@ Highlight color | Couleur de surbrillance
 Icon | Icône
 ID | Identifiant
 ID | Référence
+iFrame | Fenêtre imbriquée
 Import | Importer
 Indentation | Indentation
 Inspect | Contrôler
 Install | Installer
+Issue | Erreur
 Item | Élément
 Key | Clé
 Label | Libellé
@@ -140,6 +142,7 @@ Name | Nom
 Newsletter | Lettre d'information
 Next | Suivant
 Nickname | Pseudonyme
+Node | Nœud
 Online | En ligne
 Opt In | Participer
 Option | Option
@@ -150,6 +153,7 @@ Payload | Charge utile
 Paywall | Péage de lecture numérique
 Permission | Permission
 Placeholder | Paramètre fictif
+Plugin | Plugin
 Popup | Fenêtre intruse
 Port | Port
 Position | Position
@@ -205,6 +209,7 @@ Tag | Étiquette
 Template | Modèle
 Textarea | Zone de texte
 Theme | Thème
+Thread | Fil
 Thumbnail | Vignette
 Timeout | Délai d'expiration
 Title | Titre
@@ -224,3 +229,4 @@ Username | Nom d'utilisateur
 Webhook | Webhook
 Website | Site internet
 Widget | Widget
+Wizard | Assistant
