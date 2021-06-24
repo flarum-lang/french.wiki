@@ -8,8 +8,10 @@ Second, French guillemets (« good example ») are to be used, not double quotat
 
 English term | French translation
 ------------ | ------------------
+Abbreviate | Abréger
 Access | Accès
 Account | Compte
+Achievement | Succès
 Ad | Publicité
 Add | Ajouter
 Address | Adresse
@@ -21,6 +23,7 @@ Application | Application
 Asset | Ressource
 Attach | Joindre
 Authentication | Authentification
+Author | Auteur
 Backend | Application dorsale
 Background | Arrière-plan
 Backup | Sauvegarde
@@ -37,13 +40,17 @@ Bypass | Contourner
 Cancel | Annuler
 Categorie | Catégorie
 Categorize | Catégoriser
+Channel | Chaîne
+Clear | Effacer
 Close | Fermer
 Cluster | Grappe de serveurs
+Collection | Collection
 Composer | Compositeur
 Configuration | Configuration
 Container | Conteneur
 Continue | Continuer
 Control | Commande
+Cover | Couverture
 Create | Créer
 Criterion | Critère
 Customize | Personnaliser
@@ -53,11 +60,13 @@ Database | Base de données
 DB | Base de données
 Definition | Définition
 Delete | Supprimer
+Delimiter | Délimiter
 Description | Description
 Device | Appareil
 Directory | Répertoire
 Disable | Désactiver
 Discussion | Discussion
+Dismiss | Rejeter
 Display Name | Nom d'affichage
 Domain | Domaine
 Donate | Faire un don
@@ -80,6 +89,7 @@ Extra | Supplémentaire
 Favicon | Favicon
 Feature | Fonctionnalité
 Feed | Flux
+Feedback | Commentaire
 File | Fichier
 Filter | Filtre
 Flag | Signaler
@@ -91,6 +101,7 @@ Formatting | Mise en page
 Forum | Forum
 Frontend | Application frontale
 Frontpage | Page d'accueil
+Fullscreen | Mode plein écran
 Full Screen | Mode plein écran
 Gamification | Ludification
 Generate | Générer
@@ -116,10 +127,13 @@ Indentation | Indentation
 Inspect | Contrôler
 Install | Installer
 Issue | Erreur
+Issuer | Émetteur
 Item | Élément
 Key | Clé
+Kick | Expulser
 Label | Libellé
 Language | Langue
+Leave | Quitter
 Line | Ligne
 Locale | Variable linguistique
 Location | Emplacement
@@ -133,6 +147,7 @@ Manager | Gestionnaire
 Member | Membre
 Mention | Mentionner
 Metadata | Métadonnées
+Milestone | Milestone
 Minimize | Réduire
 Mod | Modérateur
 Modal | Fenêtre
@@ -165,14 +180,17 @@ Previous | Précédent
 Primary | Primaire
 Privacy | Confidentialité
 Random | Aléatoire
+Rating | Évaluation
 Refresh | Actualiser
 Relevance | Pertinence
 Remove | Supprimer
 Reason | Motif
 Reply | Répondre
+Repository | Dépôt
 Requirement | Restriction
 Restrict | Restreindre
 Restore | Restaurer
+Reverse Proxy | Proxy inverse
 Revision | Révision
 Role | Rôle
 Save | Enregistrer
@@ -200,6 +218,7 @@ Subject | Sujet
 Submit | Envoyer
 Submit | Soumettre
 Subscription | Abonnement
+Summary | Résumé
 Suspension | Suspension
 Switch | Interrupteur
 Syndication | Syndication
@@ -209,11 +228,14 @@ Tag | Étiquette
 Template | Modèle
 Textarea | Zone de texte
 Theme | Thème
+Thickness | Épaisseur
 Thread | Fil
-Thumbnail | Vignette
+Thumbnail | Miniature
+Ticket | Ticket
 Timeout | Délai d'expiration
 Title | Titre
 Toast | Bulle de notification
+Toggle | Commuter
 Token | Jeton
 Tools | Outils
 Translate | Traduire
@@ -226,6 +248,9 @@ Unlock | Déverrouiller
 Unsticky | Désépingler
 User | Utilisateur
 Username | Nom d'utilisateur
+Variable | Variable
+Vendor | Bibliothèque tierce
+Video | Vidéo
 Webhook | Webhook
 Website | Site internet
 Widget | Widget
