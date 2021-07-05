@@ -8,6 +8,7 @@ Second, French guillemets (« good example ») are to be used, not double quotat
 
 English term | French translation
 ------------ | ------------------
+2FA | A2F
 Abbreviate | Abréger
 Access | Accès
 Account | Compte
