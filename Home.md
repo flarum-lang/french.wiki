@@ -37,6 +37,7 @@ Body | Corps
 Bookmark | Favori
 Box | Zone
 Bucket | Espace de stockage mémoire
+Bug | Bogue
 Bypass | Contourner
 Cancel | Annuler
 Categorie | Catégorie
@@ -90,7 +91,7 @@ Extra | Supplémentaire
 Favicon | Favicon
 Feature | Fonctionnalité
 Feed | Flux
-Feedback | Commentaire
+Feedback | Retour d'expérience
 File | Fichier
 Filter | Filtre
 Flag | Signaler
