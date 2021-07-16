@@ -62,7 +62,7 @@ Database | Base de données
 DB | Base de données
 Definition | Définition
 Delete | Supprimer
-Delimiter | Délimiter
+Delimiter | Délimiteur
 Description | Description
 Device | Appareil
 Directory | Répertoire
