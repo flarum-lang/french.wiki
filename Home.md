@@ -105,6 +105,7 @@ Frontend | Application frontale
 Frontpage | Page d'accueil
 Fullscreen | Mode plein écran
 Full Screen | Mode plein écran
+Gallery | Galerie
 Gamification | Ludification
 Generate | Générer
 Group | Groupe
