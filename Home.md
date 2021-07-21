@@ -182,6 +182,7 @@ Preview | Prévisualiser
 Previous | Précédent
 Primary | Primaire
 Privacy | Confidentialité
+Provider | Fournisseur
 Random | Aléatoire
 Rating | Évaluation
 Refresh | Actualiser
