@@ -108,6 +108,7 @@ Full Screen | Mode plein écran
 Gallery | Galerie
 Gamification | Ludification
 Generate | Générer
+Graph | Graphique
 Group | Groupe
 Guest | Invité
 Guideline | Règlement
@@ -132,6 +133,7 @@ Install | Installer
 Issue | Erreur
 Issuer | Émetteur
 Item | Élément
+Interval | Intervalle
 Key | Clé
 Kick | Expulser
 Label | Libellé
@@ -214,6 +216,7 @@ Spacer | Espacement
 Split | Séparer
 Standalone | Autonome
 Start | Démarrer
+Statistic | Statistique
 Status | Statut
 Sticky | Épingler
 String | Chaîne
